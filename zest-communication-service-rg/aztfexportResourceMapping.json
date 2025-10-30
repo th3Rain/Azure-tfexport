@@ -1,0 +1,72 @@
+{
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg",
+		"resource_type": "azurerm_resource_group",
+		"resource_name": "res-0"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/CommunicationServices/zest-noreply-comm-service": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/communicationServices/zest-noreply-comm-service",
+		"resource_type": "azurerm_communication_service",
+		"resource_name": "res-1"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/CommunicationServices/zest-onboarding-comm-service": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/communicationServices/zest-onboarding-comm-service",
+		"resource_type": "azurerm_communication_service",
+		"resource_name": "res-2"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/CommunicationServices/zest-support-comm-service": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/communicationServices/zest-support-comm-service",
+		"resource_type": "azurerm_communication_service",
+		"resource_name": "res-3"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/CommunicationServices/zest-transaction-comm-service": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/communicationServices/zest-transaction-comm-service",
+		"resource_type": "azurerm_communication_service",
+		"resource_name": "res-4"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/EmailServices/zest-noreply-email-service": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/emailServices/zest-noreply-email-service",
+		"resource_type": "azurerm_email_communication_service",
+		"resource_name": "res-5"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/EmailServices/zest-noreply-email-service/Domains/zestpayment.com": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/emailServices/zest-noreply-email-service/domains/zestpayment.com",
+		"resource_type": "azurerm_email_communication_service_domain",
+		"resource_name": "res-6"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/EmailServices/zest-onboarding-email-service": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/emailServices/zest-onboarding-email-service",
+		"resource_type": "azurerm_email_communication_service",
+		"resource_name": "res-7"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/EmailServices/zest-onboarding-email-service/Domains/zestpayment.com": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/emailServices/zest-onboarding-email-service/domains/zestpayment.com",
+		"resource_type": "azurerm_email_communication_service_domain",
+		"resource_name": "res-8"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/EmailServices/zest-support-email-service": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/emailServices/zest-support-email-service",
+		"resource_type": "azurerm_email_communication_service",
+		"resource_name": "res-9"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/EmailServices/zest-support-email-service/Domains/zestpayment.com": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/emailServices/zest-support-email-service/domains/zestpayment.com",
+		"resource_type": "azurerm_email_communication_service_domain",
+		"resource_name": "res-10"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/EmailServices/zest-transaction-email-service": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/emailServices/zest-transaction-email-service",
+		"resource_type": "azurerm_email_communication_service",
+		"resource_name": "res-11"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/EmailServices/zest-transaction-email-service/Domains/zestpayment.com": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.Communication/emailServices/zest-transaction-email-service/domains/zestpayment.com",
+		"resource_type": "azurerm_email_communication_service_domain",
+		"resource_name": "res-12"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.NotificationHubs/namespaces/zest-mobile": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.NotificationHubs/namespaces/zest-mobile",
+		"resource_type": "azurerm_notification_hub_namespace",
+		"resource_name": "res-13"
+	}
+}

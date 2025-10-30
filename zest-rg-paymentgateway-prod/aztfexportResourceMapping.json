@@ -1,0 +1,27 @@
+{
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-rg-paymentgateway-prod": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-rg-paymentgateway-prod",
+		"resource_type": "azurerm_resource_group",
+		"resource_name": "res-0"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-rg-paymentgateway-prod/providers/Microsoft.Network/networkSecurityGroups/zest-ngnixaas-pg-prod-WE-vnet-nsg": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-rg-paymentgateway-prod/providers/Microsoft.Network/networkSecurityGroups/zest-ngnixaas-pg-prod-WE-vnet-nsg",
+		"resource_type": "azurerm_network_security_group",
+		"resource_name": "res-1"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-rg-paymentgateway-prod/providers/Microsoft.Network/publicIPAddresses/zest-ngnixaas-pg-prod-WE-ip": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-rg-paymentgateway-prod/providers/Microsoft.Network/publicIPAddresses/zest-ngnixaas-pg-prod-WE-ip",
+		"resource_type": "azurerm_public_ip",
+		"resource_name": "res-2"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-rg-paymentgateway-prod/providers/Microsoft.Web/staticSites/payment-pages-client-ui-prod": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-rg-paymentgateway-prod/providers/Microsoft.Web/staticSites/payment-pages-client-ui-prod",
+		"resource_type": "azurerm_static_web_app",
+		"resource_name": "res-3"
+	},
+	"/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-rg-paymentgateway-prod/providers/Microsoft.Web/staticSites/payment-pages-client-ui-prod/customDomains/paymentpages.gateway.zestpayment.com": {
+		"resource_id": "/subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-rg-paymentgateway-prod/providers/Microsoft.Web/staticSites/payment-pages-client-ui-prod/customDomains/paymentpages.gateway.zestpayment.com",
+		"resource_type": "azurerm_static_web_app_custom_domain",
+		"resource_name": "res-5"
+	}
+}

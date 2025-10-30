@@ -1,0 +1,7 @@
+Following resources are marked to be skipped:
+
+- /subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/Microsoft.NotificationHubs/namespaces/zest-mobile/authorizationRules/RootManageSharedAccessKey
+- /subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/microsoft.communication/emailservices/zest-noreply-email-service/domains/zestpayment.com/senderusernames/noreply
+- /subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/microsoft.communication/emailservices/zest-onboarding-email-service/domains/zestpayment.com/senderusernames/onboarding
+- /subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/microsoft.communication/emailservices/zest-support-email-service/domains/zestpayment.com/senderusernames/support
+- /subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-communication-service-rg/providers/microsoft.communication/emailservices/zest-transaction-email-service/domains/zestpayment.com/senderusernames/transactions

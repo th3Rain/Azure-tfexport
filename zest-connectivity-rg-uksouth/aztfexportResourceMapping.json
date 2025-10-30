@@ -1,0 +1,357 @@
+{
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/ZEST-CONNECTIVITY-RG-UKSOUTH/providers/Microsoft.Compute/disks/zest-vm-zone-prod_OsDisk_1_16c573395d984da78ece35c90bfcb9fb": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/ZEST-CONNECTIVITY-RG-UKSOUTH/providers/Microsoft.Compute/disks/zest-vm-zone-prod_OsDisk_1_16c573395d984da78ece35c90bfcb9fb",
+		"resource_type": "azurerm_managed_disk",
+		"resource_name": "res-0"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/ZEST-CONNECTIVITY-RG-UKSOUTH/providers/Microsoft.Compute/disks/zestAccessVm_os_disk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/ZEST-CONNECTIVITY-RG-UKSOUTH/providers/Microsoft.Compute/disks/zestAccessVm_os_disk",
+		"resource_type": "azurerm_managed_disk",
+		"resource_name": "res-1"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/ZEST-CONNECTIVITY-RG-UKSOUTH/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/extensions/MDE.Linux": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/ZEST-CONNECTIVITY-RG-UKSOUTH/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/extensions/MDE.Linux",
+		"resource_type": "azurerm_virtual_machine_extension",
+		"resource_name": "res-2"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/ZEST-CONNECTIVITY-RG-UKSOUTH/providers/Microsoft.Compute/virtualMachines/zest-zone-prod/extensions/MDE.Linux": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/ZEST-CONNECTIVITY-RG-UKSOUTH/providers/Microsoft.Compute/virtualMachines/zest-zone-prod/extensions/MDE.Linux",
+		"resource_type": "azurerm_virtual_machine_extension",
+		"resource_name": "res-3"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth",
+		"resource_type": "azurerm_resource_group",
+		"resource_name": "res-4"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/self-hosted-agent-data-disk-01": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/self-hosted-agent-data-disk-01",
+		"resource_type": "azurerm_managed_disk",
+		"resource_name": "res-5"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/zest-var-lib-containers": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/zest-var-lib-containers",
+		"resource_type": "azurerm_managed_disk",
+		"resource_name": "res-6"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/zest-var-lib-kubelet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/zest-var-lib-kubelet",
+		"resource_type": "azurerm_managed_disk",
+		"resource_name": "res-7"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/zest-var-lib-zonev2": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/zest-var-lib-zonev2",
+		"resource_type": "azurerm_managed_disk",
+		"resource_name": "res-8"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/zestzoneprod-datadisk-000-20250417-131711": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/zestzoneprod-datadisk-000-20250417-131711",
+		"resource_type": "azurerm_managed_disk",
+		"resource_name": "res-9"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/zestzoneprod-datadisk-001-20250417-131711": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/zestzoneprod-datadisk-001-20250417-131711",
+		"resource_type": "azurerm_managed_disk",
+		"resource_name": "res-10"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/zestzoneprod-datadisk-002-20250417-131711": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/disks/zestzoneprod-datadisk-002-20250417-131711",
+		"resource_type": "azurerm_managed_disk",
+		"resource_name": "res-11"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/snapshots/vm-zone-prod-disk-backup": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/snapshots/vm-zone-prod-disk-backup",
+		"resource_type": "azurerm_snapshot",
+		"resource_name": "res-12"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth",
+		"resource_type": "azurerm_linux_virtual_machine",
+		"resource_name": "res-13"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/dataDisks/self-hosted-agent-data-disk-01": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/dataDisks/self-hosted-agent-data-disk-01",
+		"resource_type": "azurerm_virtual_machine_data_disk_attachment",
+		"resource_name": "res-14"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/extensions/AzureMonitorLinuxAgent": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/extensions/AzureMonitorLinuxAgent",
+		"resource_type": "azurerm_virtual_machine_extension",
+		"resource_name": "res-15"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/extensions/AzurePolicyforLinux": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/extensions/AzurePolicyforLinux",
+		"resource_type": "azurerm_virtual_machine_extension",
+		"resource_name": "res-16"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/extensions/AzureSecurityLinuxAgent": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/extensions/AzureSecurityLinuxAgent",
+		"resource_type": "azurerm_virtual_machine_extension",
+		"resource_name": "res-17"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/extensions/ChangeTracking-Linux": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/extensions/ChangeTracking-Linux",
+		"resource_type": "azurerm_virtual_machine_extension",
+		"resource_name": "res-18"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/extensions/enablevmAccess": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-vm-selfhostedagent-prod-uksouth/extensions/enablevmAccess",
+		"resource_type": "azurerm_virtual_machine_extension",
+		"resource_name": "res-19"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-zone-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Compute/virtualMachines/zest-zone-prod",
+		"resource_type": "azurerm_virtual_machine",
+		"resource_name": "res-20"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Maintenance/maintenanceConfigurations/zest-selfhosted-update": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Maintenance/maintenanceConfigurations/zest-selfhosted-update",
+		"resource_type": "azurerm_maintenance_configuration",
+		"resource_name": "res-21"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.ManagedIdentity/userAssignedIdentities/zest-appg-connectivity-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.ManagedIdentity/userAssignedIdentities/zest-appg-connectivity-prod",
+		"resource_type": "azurerm_user_assigned_identity",
+		"resource_name": "res-22"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/azure-huawei": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/azure-huawei",
+		"resource_type": "azurerm_virtual_network_gateway_connection",
+		"resource_name": "res-23"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/mpgs-verve-safetoken": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/mpgs-verve-safetoken",
+		"resource_type": "azurerm_virtual_network_gateway_connection",
+		"resource_name": "res-24"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/zest-airtel-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/zest-airtel-prod",
+		"resource_type": "azurerm_virtual_network_gateway_connection",
+		"resource_name": "res-25"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/zest-glo-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/zest-glo-prod",
+		"resource_type": "azurerm_virtual_network_gateway_connection",
+		"resource_name": "res-26"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/zest-zone-21ctl": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/zest-zone-21ctl",
+		"resource_type": "azurerm_virtual_network_gateway_connection",
+		"resource_name": "res-27"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/zest-zone-azure": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/zest-zone-azure",
+		"resource_type": "azurerm_virtual_network_gateway_connection",
+		"resource_name": "res-28"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/zest-zone-mainone": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/connections/zest-zone-mainone",
+		"resource_type": "azurerm_virtual_network_gateway_connection",
+		"resource_name": "res-29"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/huawei-migration": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/huawei-migration",
+		"resource_type": "azurerm_local_network_gateway",
+		"resource_name": "res-30"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/zest-airtel-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/zest-airtel-prod",
+		"resource_type": "azurerm_local_network_gateway",
+		"resource_name": "res-31"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/zest-glo-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/zest-glo-prod",
+		"resource_type": "azurerm_local_network_gateway",
+		"resource_name": "res-32"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/zest-mpgs-verve-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/zest-mpgs-verve-prod",
+		"resource_type": "azurerm_local_network_gateway",
+		"resource_name": "res-33"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/zest-zone-21ctl-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/zest-zone-21ctl-prod",
+		"resource_type": "azurerm_local_network_gateway",
+		"resource_name": "res-34"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/zest-zone-azure-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/zest-zone-azure-prod",
+		"resource_type": "azurerm_local_network_gateway",
+		"resource_name": "res-35"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/zest-zone-mainone-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/localNetworkGateways/zest-zone-mainone-prod",
+		"resource_type": "azurerm_local_network_gateway",
+		"resource_name": "res-36"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkInterfaces/zest-vm-selfhostedagent-prod-uksouth185": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkInterfaces/zest-vm-selfhostedagent-prod-uksouth185",
+		"resource_type": "azurerm_network_interface",
+		"resource_name": "res-37"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkInterfaces/zest-vm-selfhostedagent-prod-uksouth185/networkSecurityGroups/L3N1YnNjcmlwdGlvbnMvNmY2MTgwNTQtMWI0MC00NWJhLWEwODUtNGFhZjljMGQ4MzM3L3Jlc291cmNlR3JvdXBzL3plc3QtY29ubmVjdGl2aXR5LXJnLXVrc291dGgvcHJvdmlkZXJzL01pY3Jvc29mdC5OZXR3b3JrL25ldHdvcmtTZWN1cml0eUdyb3Vwcy96ZXN0LXZtLXNlbGZob3N0ZWRhZ2VudC1wcm9kLXVrc291dGgtbnNn": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkInterfaces/zest-vm-selfhostedagent-prod-uksouth185|/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-selfhostedagent-prod-uksouth-nsg",
+		"resource_type": "azurerm_network_interface_security_group_association",
+		"resource_name": "res-38"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkInterfaces/zest-vm-zone-prod771": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkInterfaces/zest-vm-zone-prod771",
+		"resource_type": "azurerm_network_interface",
+		"resource_name": "res-39"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkInterfaces/zest-vm-zone-prod771/networkSecurityGroups/L3N1YnNjcmlwdGlvbnMvNmY2MTgwNTQtMWI0MC00NWJhLWEwODUtNGFhZjljMGQ4MzM3L3Jlc291cmNlR3JvdXBzL3plc3QtY29ubmVjdGl2aXR5LXJnLXVrc291dGgvcHJvdmlkZXJzL01pY3Jvc29mdC5OZXR3b3JrL25ldHdvcmtTZWN1cml0eUdyb3Vwcy96ZXN0LXZtLXpvbmUtcHJvZC1uc2c=": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkInterfaces/zest-vm-zone-prod771|/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-zone-prod-nsg",
+		"resource_type": "azurerm_network_interface_security_group_association",
+		"resource_name": "res-40"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkInterfaces/zest-zone-prod-nic-caacc4ddc16c4647aa7a5d64e8c1b985": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkInterfaces/zest-zone-prod-nic-caacc4ddc16c4647aa7a5d64e8c1b985",
+		"resource_type": "azurerm_network_interface",
+		"resource_name": "res-41"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkInterfaces/zestJumpboxNic": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkInterfaces/zestJumpboxNic",
+		"resource_type": "azurerm_network_interface",
+		"resource_name": "res-42"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/Zestaccessvm-nsg": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/Zestaccessvm-nsg",
+		"resource_type": "azurerm_network_security_group",
+		"resource_name": "res-43"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-selfhostedagent-prod-uksouth-nsg": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-selfhostedagent-prod-uksouth-nsg",
+		"resource_type": "azurerm_network_security_group",
+		"resource_name": "res-44"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-selfhostedagent-prod-uksouth-nsg/securityRules/HTTPS": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-selfhostedagent-prod-uksouth-nsg/securityRules/HTTPS",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-45"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-selfhostedagent-prod-uksouth-nsg/securityRules/SSH": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-selfhostedagent-prod-uksouth-nsg/securityRules/SSH",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-46"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-zone-prod-nsg": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-zone-prod-nsg",
+		"resource_type": "azurerm_network_security_group",
+		"resource_name": "res-47"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-zone-prod-nsg/securityRules/HTTPS": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-zone-prod-nsg/securityRules/HTTPS",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-48"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-zone-prod-nsg/securityRules/allow-zone-incoming": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-zone-prod-nsg/securityRules/allow-zone-incoming",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-49"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-zone-prod-nsg/securityRules/allow-zone-outgoing": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-zone-prod-nsg/securityRules/allow-zone-outgoing",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-50"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-zone-prod-nsg/securityRules/allow-zonevm-to-cluster": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/networkSecurityGroups/zest-vm-zone-prod-nsg/securityRules/allow-zonevm-to-cluster",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-51"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/privateEndpoints/zest-db-zone-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/privateEndpoints/zest-db-zone-prod",
+		"resource_type": "azurerm_private_endpoint",
+		"resource_name": "res-52"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/publicIPAddresses/zest-pip-agw-connectivity-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/publicIPAddresses/zest-pip-agw-connectivity-prod",
+		"resource_type": "azurerm_public_ip",
+		"resource_name": "res-54"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway",
+		"resource_type": "azurerm_route_table",
+		"resource_name": "res-55"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-airtel-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-airtel-prod",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-56"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-glo-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-glo-prod",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-57"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-inq": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-inq",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-58"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-mpgs-verve": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-mpgs-verve",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-59"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-zone-vm": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-zone-vm",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-60"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-zone-vm-1": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-zone-vm-1",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-61"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-zone-vm-2": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-zone-vm-2",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-62"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-zone-vm-3": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-hub-vpngateway/routes/zest-zone-vm-3",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-63"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-mpgs-verve": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-mpgs-verve",
+		"resource_type": "azurerm_route_table",
+		"resource_name": "res-64"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-mpgs-verve/routes/zest-mpgs-verve": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-mpgs-verve/routes/zest-mpgs-verve",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-65"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-zone": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-zone",
+		"resource_type": "azurerm_route_table",
+		"resource_name": "res-66"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-zone/routes/zest-zone-encryption-domain": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-zone/routes/zest-zone-encryption-domain",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-67"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-zone/routes/zest-zone-outbound": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-zone/routes/zest-zone-outbound",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-68"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-zone/routes/zest-zone-vm-1": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-zone/routes/zest-zone-vm-1",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-69"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-zone/routes/zest-zone-vm-2": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-zone/routes/zest-zone-vm-2",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-70"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-zone/routes/zest-zone-vm-3": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/routeTables/zest-zone/routes/zest-zone-vm-3",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-71"
+	}
+}

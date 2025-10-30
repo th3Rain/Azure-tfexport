@@ -1,0 +1,1242 @@
+{
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth",
+		"resource_type": "azurerm_resource_group",
+		"resource_name": "res-0"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/applicationGatewayWebApplicationFirewallPolicies/zest-waf-connectivity": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/applicationGatewayWebApplicationFirewallPolicies/zest-waf-connectivity",
+		"resource_type": "azurerm_web_application_firewall_policy",
+		"resource_name": "res-1"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/azureFirewalls/zest-azfw-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/azureFirewalls/zest-azfw-uksouth",
+		"resource_type": "azurerm_firewall",
+		"resource_name": "res-2"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/bastionHosts/zest-bastion": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/bastionHosts/zest-bastion",
+		"resource_type": "azurerm_bastion_host",
+		"resource_name": "res-3"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/connections/zest-to-NIBBS-connection": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/connections/zest-to-NIBBS-connection",
+		"resource_type": "azurerm_virtual_network_gateway_connection",
+		"resource_name": "res-4"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/firewallPolicies/zest-azfwpolicy-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/firewallPolicies/zest-azfwpolicy-uksouth",
+		"resource_type": "azurerm_firewall_policy",
+		"resource_name": "res-5"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/firewallPolicies/zest-azfwpolicy-uksouth/ruleCollectionGroups/DefaultDnatRuleCollectionGroup": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/firewallPolicies/zest-azfwpolicy-uksouth/ruleCollectionGroups/DefaultDnatRuleCollectionGroup",
+		"resource_type": "azurerm_firewall_policy_rule_collection_group",
+		"resource_name": "res-6"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/firewallPolicies/zest-azfwpolicy-uksouth/ruleCollectionGroups/Zest-PaymentGateway-RuleCollectionGroup": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/firewallPolicies/zest-azfwpolicy-uksouth/ruleCollectionGroups/Zest-PaymentGateway-RuleCollectionGroup",
+		"resource_type": "azurerm_firewall_policy_rule_collection_group",
+		"resource_name": "res-7"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/firewallPolicies/zest-azfwpolicy-uksouth/ruleCollectionGroups/Zest-Production-firewall-rule-collection": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/firewallPolicies/zest-azfwpolicy-uksouth/ruleCollectionGroups/Zest-Production-firewall-rule-collection",
+		"resource_type": "azurerm_firewall_policy_rule_collection_group",
+		"resource_name": "res-8"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/firewallPolicies/zest-azfwpolicy-uksouth/ruleCollectionGroups/Zest-Production-rule-collection": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/firewallPolicies/zest-azfwpolicy-uksouth/ruleCollectionGroups/Zest-Production-rule-collection",
+		"resource_type": "azurerm_firewall_policy_rule_collection_group",
+		"resource_name": "res-9"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/localNetworkGateways/Zest-NIBBS-local_network_gateway-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/localNetworkGateways/Zest-NIBBS-local_network_gateway-uksouth",
+		"resource_type": "azurerm_local_network_gateway",
+		"resource_name": "res-10"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/natGateways/zest-NAT-prod-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/natGateways/zest-NAT-prod-uksouth",
+		"resource_type": "azurerm_nat_gateway",
+		"resource_name": "res-11"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/natGateways/zest-NAT-prod-uksouth/publicIPAddresses/L3N1YnNjcmlwdGlvbnMvNmY2MTgwNTQtMWI0MC00NWJhLWEwODUtNGFhZjljMGQ4MzM3L3Jlc291cmNlR3JvdXBzL3plc3QtcmctaHViTmV0LXVrc291dGgvcHJvdmlkZXJzL01pY3Jvc29mdC5OZXR3b3JrL3B1YmxpY0lQQWRkcmVzc2VzL3plc3QtTkFULXBpcC1wcm9k": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/natGateways/zest-NAT-prod-uksouth|/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/publicIPAddresses/zest-NAT-pip-prod",
+		"resource_type": "azurerm_nat_gateway_public_ip_association",
+		"resource_name": "res-12"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet",
+		"resource_type": "azurerm_network_security_group",
+		"resource_name": "res-13"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowAzureCloudOutbound": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowAzureCloudOutbound",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-14"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowAzureLoadBalancerInbound": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowAzureLoadBalancerInbound",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-15"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowBastionCommunication": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowBastionCommunication",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-16"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowBastionHostCommunication": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowBastionHostCommunication",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-17"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowGatewayManagerInbound": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowGatewayManagerInbound",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-18"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowGetSessionInformation": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowGetSessionInformation",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-19"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowHttpsInbound": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowHttpsInbound",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-20"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowSshRDPOutbound": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/networkSecurityGroups/nsg-AzureBastionSubnet/securityRules/AllowSshRDPOutbound",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-21"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.adf.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.adf.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-22"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.adf.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.adf.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-23"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.afs.azure.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.afs.azure.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-24"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.afs.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.afs.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-25"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.agentsvc.azure-automation.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.agentsvc.azure-automation.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-26"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.agentsvc.azure-automation.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.agentsvc.azure-automation.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-27"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.analysis.windows.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.analysis.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-28"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.analysis.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.analysis.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-29"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.api.azureml.ms": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.api.azureml.ms",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-30"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.api.azureml.ms/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.api.azureml.ms/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-31"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azconfig.io": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azconfig.io",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-32"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azconfig.io/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azconfig.io/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-33"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-api.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-api.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-34"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-api.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-api.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-35"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-automation.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-automation.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-36"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-automation.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-automation.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-37"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-devices-provisioning.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-devices-provisioning.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-38"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-devices-provisioning.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-devices-provisioning.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-39"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-devices.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-devices.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-40"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-devices.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azure-devices.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-41"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-42"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/virtualNetworkLinks/hub-to-acr-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/virtualNetworkLinks/hub-to-acr-prod",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-43"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-44"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/virtualNetworkLinks/vnet-dnscr-zpay-prod-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/virtualNetworkLinks/vnet-dnscr-zpay-prod-uksouth",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-45"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurehdinsight.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurehdinsight.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-46"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurehdinsight.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurehdinsight.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-47"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurehealthcareapis.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurehealthcareapis.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-48"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurehealthcareapis.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurehealthcareapis.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-49"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurestaticapps.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurestaticapps.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-50"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurestaticapps.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurestaticapps.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-51"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azuresynapse.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azuresynapse.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-52"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azuresynapse.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azuresynapse.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-53"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurewebsites.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurewebsites.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-54"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurewebsites.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurewebsites.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-55"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.batch.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.batch.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-56"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.batch.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.batch.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-57"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-58"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-59"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/virtualNetworkLinks/link-prodvnet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/virtualNetworkLinks/link-prodvnet",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-60"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/virtualNetworkLinks/onlinenetwork-vnet-link": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/virtualNetworkLinks/onlinenetwork-vnet-link",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-61"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.cassandra.cosmos.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.cassandra.cosmos.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-62"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.cassandra.cosmos.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.cassandra.cosmos.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-63"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.cognitiveservices.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.cognitiveservices.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-64"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.cognitiveservices.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.cognitiveservices.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-65"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.database.windows.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.database.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-66"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.database.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.database.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-67"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.datafactory.azure.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.datafactory.azure.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-68"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.datafactory.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.datafactory.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-69"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dev.azuresynapse.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dev.azuresynapse.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-70"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dev.azuresynapse.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dev.azuresynapse.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-71"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dfs.core.windows.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dfs.core.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-72"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dfs.core.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dfs.core.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-73"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dfs.core.windows.net/virtualNetworkLinks/onlineNetworkProd_Link": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dfs.core.windows.net/virtualNetworkLinks/onlineNetworkProd_Link",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-74"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dicom.azurehealthcareapis.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dicom.azurehealthcareapis.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-75"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dicom.azurehealthcareapis.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dicom.azurehealthcareapis.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-76"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.digitaltwins.azure.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.digitaltwins.azure.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-77"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.digitaltwins.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.digitaltwins.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-78"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.directline.botframework.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.directline.botframework.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-79"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.directline.botframework.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.directline.botframework.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-80"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.documents.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.documents.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-81"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.documents.azure.com/virtualNetworkLinks/Zest-OnlinNetworkProdVNet-Link": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.documents.azure.com/virtualNetworkLinks/Zest-OnlinNetworkProdVNet-Link",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-82"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.documents.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.documents.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-83"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.eventgrid.azure.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.eventgrid.azure.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-84"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.eventgrid.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.eventgrid.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-85"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-86"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-87"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.gremlin.cosmos.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.gremlin.cosmos.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-88"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.gremlin.cosmos.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.gremlin.cosmos.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-89"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.guestconfiguration.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.guestconfiguration.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-90"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.guestconfiguration.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.guestconfiguration.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-91"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.his.arc.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.his.arc.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-92"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.his.arc.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.his.arc.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-93"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.kubernetesconfiguration.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.kubernetesconfiguration.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-94"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.kubernetesconfiguration.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.kubernetesconfiguration.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-95"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.managedhsm.azure.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.managedhsm.azure.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-96"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.managedhsm.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.managedhsm.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-97"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mariadb.database.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mariadb.database.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-98"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mariadb.database.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mariadb.database.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-99"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.media.azure.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.media.azure.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-100"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.media.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.media.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-101"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mongo.cosmos.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mongo.cosmos.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-102"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mongo.cosmos.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mongo.cosmos.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-103"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.monitor.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.monitor.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-104"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.monitor.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.monitor.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-105"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-106"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-107"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.notebooks.azure.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.notebooks.azure.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-108"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.notebooks.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.notebooks.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-109"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.ods.opinsights.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.ods.opinsights.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-110"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.ods.opinsights.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.ods.opinsights.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-111"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.oms.opinsights.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.oms.opinsights.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-112"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.oms.opinsights.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.oms.opinsights.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-113"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.openai.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.openai.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-114"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.openai.azure.com/virtualNetworkLinks/h46u2bepcih6i": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.openai.azure.com/virtualNetworkLinks/h46u2bepcih6i",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-115"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.pbidedicated.windows.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.pbidedicated.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-116"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.pbidedicated.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.pbidedicated.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-117"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.postgres.database.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.postgres.database.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-118"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.postgres.database.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.postgres.database.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-119"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.prod.migration.windowsazure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.prod.migration.windowsazure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-120"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.prod.migration.windowsazure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.prod.migration.windowsazure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-121"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.purview.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.purview.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-122"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.purview.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.purview.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-123"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.purviewstudio.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.purviewstudio.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-124"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.purviewstudio.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.purviewstudio.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-125"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.queue.core.windows.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.queue.core.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-126"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.queue.core.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.queue.core.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-127"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.redis.cache.windows.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.redis.cache.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-128"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.redis.cache.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.redis.cache.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-129"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.redisenterprise.cache.azure.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.redisenterprise.cache.azure.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-130"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.redisenterprise.cache.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.redisenterprise.cache.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-131"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.search.windows.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.search.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-132"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.search.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.search.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-133"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.search.windows.net/virtualNetworkLinks/onlineNetwork-VNet-Link": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.search.windows.net/virtualNetworkLinks/onlineNetwork-VNet-Link",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-134"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.service.signalr.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.service.signalr.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-135"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.service.signalr.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.service.signalr.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-136"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.servicebus.windows.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.servicebus.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-137"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.servicebus.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.servicebus.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-138"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.siterecovery.windowsazure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.siterecovery.windowsazure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-139"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.siterecovery.windowsazure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.siterecovery.windowsazure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-140"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.sql.azuresynapse.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.sql.azuresynapse.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-141"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.sql.azuresynapse.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.sql.azuresynapse.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-142"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.table.core.windows.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.table.core.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-143"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.table.core.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.table.core.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-144"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.table.cosmos.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.table.cosmos.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-145"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.table.cosmos.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.table.cosmos.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-146"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.tip1.powerquery.microsoft.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.tip1.powerquery.microsoft.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-147"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.tip1.powerquery.microsoft.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.tip1.powerquery.microsoft.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-148"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.token.botframework.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.token.botframework.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-149"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.token.botframework.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.token.botframework.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-150"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uks.backup.windowsazure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uks.backup.windowsazure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-151"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uks.backup.windowsazure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uks.backup.windowsazure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-152"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uksouth.azmk8s.io": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uksouth.azmk8s.io",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-153"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uksouth.azmk8s.io/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uksouth.azmk8s.io/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-154"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uksouth.batch.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uksouth.batch.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-155"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uksouth.batch.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uksouth.batch.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-156"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uksouth.kusto.windows.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uksouth.kusto.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-157"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uksouth.kusto.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.uksouth.kusto.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-158"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-159"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/virtualNetworkLinks/hub-to-kv-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/virtualNetworkLinks/hub-to-kv-prod",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-160"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-161"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/virtualNetworkLinks/vnet-dnscr-zpay-prod-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/virtualNetworkLinks/vnet-dnscr-zpay-prod-uksouth",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-162"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/virtualNetworkLinks/zest-hub-to-identity": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/virtualNetworkLinks/zest-hub-to-identity",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-163"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.web.core.windows.net": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.web.core.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-164"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.web.core.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.web.core.windows.net/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-165"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.webpubsub.azure.com": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.webpubsub.azure.com",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-166"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.webpubsub.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.webpubsub.azure.com/virtualNetworkLinks/link-cqivlsobm4mbk",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-167"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateEndpoints/appgw-connectivity-pe": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/privateEndpoints/appgw-connectivity-pe",
+		"resource_type": "azurerm_private_endpoint",
+		"resource_name": "res-168"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/publicIPAddresses/zest-NAT-pip-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/publicIPAddresses/zest-NAT-pip-prod",
+		"resource_type": "azurerm_public_ip",
+		"resource_name": "res-169"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/publicIPAddresses/zest-Vpn-Gateway-PublicIp": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/publicIPAddresses/zest-Vpn-Gateway-PublicIp",
+		"resource_type": "azurerm_public_ip",
+		"resource_name": "res-170"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/publicIPAddresses/zest-azfw-uksouth-PublicIp": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/publicIPAddresses/zest-azfw-uksouth-PublicIp",
+		"resource_type": "azurerm_public_ip",
+		"resource_name": "res-171"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/publicIPAddresses/zest-azfw-uksouth-PublicIp2": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/publicIPAddresses/zest-azfw-uksouth-PublicIp2",
+		"resource_type": "azurerm_public_ip",
+		"resource_name": "res-172"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/publicIPAddresses/zest-bastion-PublicIp": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/publicIPAddresses/zest-bastion-PublicIp",
+		"resource_type": "azurerm_public_ip",
+		"resource_name": "res-173"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/TEST": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/TEST",
+		"resource_type": "azurerm_route_table",
+		"resource_name": "res-174"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/TEST/routes/Default-To-Internet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/TEST/routes/Default-To-Internet",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-175"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/TEST/routes/NIBBS-via-P2S": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/TEST/routes/NIBBS-via-P2S",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-176"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable",
+		"resource_type": "azurerm_route_table",
+		"resource_name": "res-177"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/Zest-hub-to-NIBBS-test": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/Zest-hub-to-NIBBS-test",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-178"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/windowsupdate": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/windowsupdate",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-179"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/windowsupdate2": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/windowsupdate2",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-180"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/zesl-routetoidentity": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/zesl-routetoidentity",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-181"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/zest-hub-inq": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/zest-hub-inq",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-182"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/zest-hub-outbound": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/zest-hub-outbound",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-183"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/zest-hub-to-aks": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/zest-hub-to-aks",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-184"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/zest-hub-to-preprod-podset": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/zest-hub-to-preprod-podset",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-185"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/zest-hub-to-prerod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/routeTables/zest-hub-routetable/routes/zest-hub-to-prerod",
+		"resource_type": "azurerm_route",
+		"resource_name": "res-186"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworkGateways/zest-Vpn-Gateway": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworkGateways/zest-Vpn-Gateway",
+		"resource_type": "azurerm_virtual_network_gateway",
+		"resource_name": "res-187"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworkGateways/zest-Vpn-Gateway/natRules/zest-mpgs-verve": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworkGateways/zest-Vpn-Gateway/natRules/zest-mpgs-verve",
+		"resource_type": "azurerm_virtual_network_gateway_nat_rule",
+		"resource_name": "res-188"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworkGateways/zest-Vpn-Gateway/natRules/zest-zone-vm": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworkGateways/zest-Vpn-Gateway/natRules/zest-zone-vm",
+		"resource_type": "azurerm_virtual_network_gateway_nat_rule",
+		"resource_name": "res-189"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth",
+		"resource_type": "azurerm_virtual_network",
+		"resource_name": "res-190"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/ApplicationGatewaySubnet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/ApplicationGatewaySubnet",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-191"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/AzureBastionSubnet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/AzureBastionSubnet",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-192"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/AzureBastionSubnet/networkSecurityGroups/L3N1YnNjcmlwdGlvbnMvNmY2MTgwNTQtMWI0MC00NWJhLWEwODUtNGFhZjljMGQ4MzM3L3Jlc291cmNlR3JvdXBzL3plc3QtcmctaHViTmV0LXVrc291dGgvcHJvdmlkZXJzL01pY3Jvc29mdC5OZXR3b3JrL25ldHdvcmtTZWN1cml0eUdyb3Vwcy9uc2ctQXp1cmVCYXN0aW9uU3VibmV0": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/AzureBastionSubnet",
+		"resource_type": "azurerm_subnet_network_security_group_association",
+		"resource_name": "res-193"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/AzureFirewallSubnet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/AzureFirewallSubnet",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-194"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/AzureFirewallSubnet/natGateways/L3N1YnNjcmlwdGlvbnMvNmY2MTgwNTQtMWI0MC00NWJhLWEwODUtNGFhZjljMGQ4MzM3L3Jlc291cmNlR3JvdXBzL3plc3QtcmctaHViTmV0LXVrc291dGgvcHJvdmlkZXJzL01pY3Jvc29mdC5OZXR3b3JrL25hdEdhdGV3YXlzL3plc3QtTkFULXByb2QtdWtzb3V0aA==": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/AzureFirewallSubnet",
+		"resource_type": "azurerm_subnet_nat_gateway_association",
+		"resource_name": "res-195"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/GatewaySubnet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/GatewaySubnet",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-196"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/GatewaySubnet/routeTables/L3N1YnNjcmlwdGlvbnMvNmY2MTgwNTQtMWI0MC00NWJhLWEwODUtNGFhZjljMGQ4MzM3L3Jlc291cmNlR3JvdXBzL3plc3QtY29ubmVjdGl2aXR5LXJnLXVrc291dGgvcHJvdmlkZXJzL01pY3Jvc29mdC5OZXR3b3JrL3JvdXRlVGFibGVzL3plc3QtaHViLXZwbmdhdGV3YXk=": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/GatewaySubnet",
+		"resource_type": "azurerm_subnet_route_table_association",
+		"resource_name": "res-197"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/PrivateLinkIntegration": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/PrivateLinkIntegration",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-198"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/SelfHostedAgentSubnet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/SelfHostedAgentSubnet",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-199"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/Zest-connectivity-jumpbox-subnet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/Zest-connectivity-jumpbox-subnet",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-200"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/Zest-connectivity-jumpbox-subnet/routeTables/L3N1YnNjcmlwdGlvbnMvNmY2MTgwNTQtMWI0MC00NWJhLWEwODUtNGFhZjljMGQ4MzM3L3Jlc291cmNlR3JvdXBzL3plc3QtcmctaHViTmV0LXVrc291dGgvcHJvdmlkZXJzL01pY3Jvc29mdC5OZXR3b3JrL3JvdXRlVGFibGVzL3plc3QtaHViLXJvdXRldGFibGU=": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/Zest-connectivity-jumpbox-subnet",
+		"resource_type": "azurerm_subnet_route_table_association",
+		"resource_name": "res-201"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/appgw-pe": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/appgw-pe",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-202"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/zest-airtel-subnet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/zest-airtel-subnet",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-203"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/zest-dns-server": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/zest-dns-server",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-204"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/zest-dns-server/networkSecurityGroups/L3N1YnNjcmlwdGlvbnMvNmY2MTgwNTQtMWI0MC00NWJhLWEwODUtNGFhZjljMGQ4MzM3L3Jlc291cmNlR3JvdXBzL3plc3QtRE5TLWZvcndhcmRlci9wcm92aWRlcnMvTWljcm9zb2Z0Lk5ldHdvcmsvbmV0d29ya1NlY3VyaXR5R3JvdXBzL3plc3QtbnNnLWRuc2ZvcndhcmRlci11a3NvdXRo": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/zest-dns-server",
+		"resource_type": "azurerm_subnet_network_security_group_association",
+		"resource_name": "res-205"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/zest-dns-server/routeTables/L3N1YnNjcmlwdGlvbnMvNmY2MTgwNTQtMWI0MC00NWJhLWEwODUtNGFhZjljMGQ4MzM3L3Jlc291cmNlR3JvdXBzL3plc3QtcmctaHViTmV0LXVrc291dGgvcHJvdmlkZXJzL01pY3Jvc29mdC5OZXR3b3JrL3JvdXRlVGFibGVzL3plc3QtaHViLXJvdXRldGFibGU=": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/zest-dns-server",
+		"resource_type": "azurerm_subnet_route_table_association",
+		"resource_name": "res-206"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/zest-zone-subnet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/zest-zone-subnet",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-207"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/zest-zone-subnet/routeTables/L3N1YnNjcmlwdGlvbnMvNmY2MTgwNTQtMWI0MC00NWJhLWEwODUtNGFhZjljMGQ4MzM3L3Jlc291cmNlR3JvdXBzL3plc3QtY29ubmVjdGl2aXR5LXJnLXVrc291dGgvcHJvdmlkZXJzL01pY3Jvc29mdC5OZXR3b3JrL3JvdXRlVGFibGVzL3plc3Qtem9uZQ==": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/subnets/zest-zone-subnet",
+		"resource_type": "azurerm_subnet_route_table_association",
+		"resource_name": "res-208"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/virtualNetworkPeerings/hub-vnet-to-marketplace-prod-vnet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/virtualNetworkPeerings/hub-vnet-to-marketplace-prod-vnet",
+		"resource_type": "azurerm_virtual_network_peering",
+		"resource_name": "res-209"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/virtualNetworkPeerings/peer-hub-to-aks-pg-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/virtualNetworkPeerings/peer-hub-to-aks-pg-prod",
+		"resource_type": "azurerm_virtual_network_peering",
+		"resource_name": "res-210"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/virtualNetworkPeerings/peering-from-hub-vnet-to-zpay-vnet": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/virtualNetworkPeerings/peering-from-hub-vnet-to-zpay-vnet",
+		"resource_type": "azurerm_virtual_network_peering",
+		"resource_name": "res-211"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/virtualNetworkPeerings/zest-peered-hub-to-identity": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Network/virtualNetworks/zest-hub-uksouth/virtualNetworkPeerings/zest-peered-hub-to-identity",
+		"resource_type": "azurerm_virtual_network_peering",
+		"resource_name": "res-212"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Storage/storageAccounts/nsgconnectivitytest": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Storage/storageAccounts/nsgconnectivitytest",
+		"resource_type": "azurerm_storage_account",
+		"resource_name": "res-213"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Storage/storageAccounts/nsgconnectivitytest/blobServices/default/containers/glo": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Storage/storageAccounts/nsgconnectivitytest/blobServices/default/containers/glo",
+		"resource_type": "azurerm_storage_container",
+		"resource_name": "res-215"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Storage/storageAccounts/nsgconnectivitytest/blobServices/default/containers/zone": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Storage/storageAccounts/nsgconnectivitytest/blobServices/default/containers/zone",
+		"resource_type": "azurerm_storage_container",
+		"resource_name": "res-216"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Storage/storageAccounts/nsgconnectivitytest/queueServices/default": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Storage/storageAccounts/nsgconnectivitytest",
+		"resource_type": "azurerm_storage_account_queue_properties",
+		"resource_name": "res-218"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/microsoft.insights/actiongroups/Zest-Connectivity-IDS_IPS-ActionGroup": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Insights/actionGroups/Zest-Connectivity-IDS_IPS-ActionGroup",
+		"resource_type": "azurerm_monitor_action_group",
+		"resource_name": "res-220"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/microsoft.insights/scheduledqueryrules/zest-hub-Critical-firewall-IDSIPS": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Insights/scheduledQueryRules/zest-hub-Critical-firewall-IDSIPS",
+		"resource_type": "azurerm_monitor_scheduled_query_rules_alert_v2",
+		"resource_name": "res-221"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/microsoft.insights/scheduledqueryrules/zest-hub-Error-firewall-IDSIPS": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Insights/scheduledQueryRules/zest-hub-Error-firewall-IDSIPS",
+		"resource_type": "azurerm_monitor_scheduled_query_rules_alert_v2",
+		"resource_name": "res-222"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/microsoft.insights/scheduledqueryrules/zest-hub-firewall-IDSIPS": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubNet-uksouth/providers/Microsoft.Insights/scheduledQueryRules/zest-hub-firewall-IDSIPS",
+		"resource_type": "azurerm_monitor_scheduled_query_rules_alert_v2",
+		"resource_name": "res-223"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/A/crzestpgprodtyafo6nz4nxey": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/A/crzestpgprodtyafo6nz4nxey",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-234"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/A/crzestpgprodtyafo6nz4nxey.uksouth.data": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/A/crzestpgprodtyafo6nz4nxey.uksouth.data",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-235"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/A/crzpayproduksouth6of3fyscazpcq": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/A/crzpayproduksouth6of3fyscazpcq",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-236"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/A/crzpayproduksouth6of3fyscazpcq.uksouth.data": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.azurecr.io/A/crzpayproduksouth6of3fyscazpcq.uksouth.data",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-237"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/A/storepgatewayproduksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/A/storepgatewayproduksouth",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-245"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/A/zeststorecusbotproduks01": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/A/zeststorecusbotproduks01",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-246"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dfs.core.windows.net/A/storepgatewayproduksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dfs.core.windows.net/A/storepgatewayproduksouth",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-253"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dfs.core.windows.net/A/zeststorecusbotproduks01": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.dfs.core.windows.net/A/zeststorecusbotproduks01",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-254"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.documents.azure.com/A/zest-cosmosdb-customer-bot-prod-uksouth-01": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.documents.azure.com/A/zest-cosmosdb-customer-bot-prod-uksouth-01",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-259"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.documents.azure.com/A/zest-cosmosdb-customer-bot-prod-uksouth-01-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.documents.azure.com/A/zest-cosmosdb-customer-bot-prod-uksouth-01-uksouth",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-260"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-db-mktp-prod-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-db-mktp-prod-uksouth",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-273"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-mysql-zpay-preprod-westeurope": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-mysql-zpay-preprod-westeurope",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-274"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-mysqldb-paymentgateway-prod-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-mysqldb-paymentgateway-prod-uksouth",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-275"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-mysqldb-zpay-prod-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-mysqldb-zpay-prod-uksouth",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-276"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-payment-gateway-bk": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-payment-gateway-bk",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-277"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-payment-gateway-prod": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-payment-gateway-prod",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-278"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-prod-paymentgateway-rds": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/A/zest-prod-paymentgateway-rds",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-279"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/virtualNetworkLinks/agjfkt7tjveza": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/virtualNetworkLinks/agjfkt7tjveza",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-281"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/virtualNetworkLinks/x5lxw4i6l4ry2": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.mysql.database.azure.com/virtualNetworkLinks/x5lxw4i6l4ry2",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-282"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.openai.azure.com/A/zest-openai-custbot-prod-uksouth-01": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.openai.azure.com/A/zest-openai-custbot-prod-uksouth-01",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-286"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.search.windows.net/A/zest-aisearch-customer-bot-prod-uksouth-01": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.search.windows.net/A/zest-aisearch-customer-bot-prod-uksouth-01",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-296"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/A/kv-zestpgprodtyafo6nz4nx": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/A/kv-zestpgprodtyafo6nz4nx",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-310"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/A/kv-zpayproduksouth6of3fy": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/A/kv-zpayproduksouth6of3fy",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-311"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/A/n8o-151yfo965wq": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/A/n8o-151yfo965wq",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-312"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/A/w740zmp9rqaesaf": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/A/w740zmp9rqaesaf",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-313"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/A/zest-dc-managem": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/A/zest-dc-managem",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-314"
+	},
+	"/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/A/zest-kv-identity-uksouth": {
+		"resource_id": "/subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-rg-hubnet-uksouth/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/A/zest-kv-identity-uksouth",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-315"
+	}
+}

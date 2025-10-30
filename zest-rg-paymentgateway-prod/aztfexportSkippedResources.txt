@@ -1,0 +1,3 @@
+Following resources are marked to be skipped:
+
+- /subscriptions/af0bb76d-46c7-4077-ac3a-e5b4e563d82f/resourceGroups/zest-rg-paymentgateway-prod/providers/Microsoft.Web/staticSites/payment-pages-client-ui-prod/basicAuth/default

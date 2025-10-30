@@ -1,0 +1,29 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+.terraform.tfstate.d/
+*.tfvars
+*.tfvars.json
+*.tfplan
+*.tfbackup
+
+# Local editor / OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# Node
+node_modules/
+
+# NOTE: Keep .terraform.lock.hcl in VCS for provider dependency pinning

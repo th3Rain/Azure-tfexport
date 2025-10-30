@@ -1,0 +1,3 @@
+Following resources are marked to be skipped:
+
+- /subscriptions/6f618054-1b40-45ba-a085-4aaf9c0d8337/resourceGroups/zest-connectivity-rg-uksouth/providers/Microsoft.Network/privateEndpoints/zest-db-zone-prod/privateDnsZoneGroups/default
